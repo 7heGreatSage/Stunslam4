@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "shieldmace",
+  "version": "${version}",
+  "name": "ShieldMace Combo",
+  "description": "Automatically breaks a blocking player's shield with an axe and swaps to a mace with customizable millisecond delays when falling >5 blocks.",
+  "authors": [
+    "ShieldMace"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.shieldmace.ShieldMaceClient"
+    ]
+  },
+  "mixins": [
+    "shieldmace.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
